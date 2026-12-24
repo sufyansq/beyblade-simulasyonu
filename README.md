@@ -166,7 +166,6 @@ beyblade-simulasyonu/
     ├── Admin.h                    # Admin alt sınıfı
     └── utils.h                    # Sabitler, güvenli girdi okuma ve ROT47 yardımcısı
 ```
-
 ---
 
 ## Rapor ve Dokümantasyon
