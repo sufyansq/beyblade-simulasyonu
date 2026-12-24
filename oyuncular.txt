@@ -1,0 +1,6 @@
+oyuncu1 oyuncu1 1234 40
+oyuncu2 oyuncu2 1234 50
+oyuncu3 oyuncu3 1234 50
+oyuncu4 oyuncu4 1234 50
+oyuncu5 oyuncu5 1234 50
+oyuncu6 oyuncu6 1234 50

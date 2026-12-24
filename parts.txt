@@ -1,0 +1,6 @@
+AR guclu
+AR zayif
+AR orta
+BB plastik
+BB metal
+BB kaucuk

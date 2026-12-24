@@ -1,0 +1,6 @@
+oyuncu1 100 orta metal Dranzer
+oyuncu2 100 guclu kaucuk Draciel
+oyuncu3 100 orta metal Dranzer
+oyuncu4 100 orta plastik Draciel
+oyuncu5 100 zayif plastik Dragoon
+oyuncu6 100 zayif plastik Dranzer
